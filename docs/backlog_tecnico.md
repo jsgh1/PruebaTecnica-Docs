@@ -8,13 +8,13 @@ Organizar la estabilización del proyecto con historias de usuario técnicas, pr
 
 | ID | Historia de usuario | Prioridad | Dependencias | Estado sugerido | Entregable asociado |
 |---|---|---|---|---|---|
-| HU-001 | Como equipo técnico, quiero identificar y documentar los dominios funcionales del modelo existente para comprender el alcance y las dependencias del sistema. | Alta | Ninguna | Terminado | `docs/analisis_dominios.md` |
-| HU-002 | Como equipo de desarrollo, quiero organizar la estructura base del repositorio y definir ramas `develop`, `qa` y `main` para controlar cambios y despliegues. | Alta | HU-001 | Terminado | ambos repos + `docs/flujo_versionamiento.md` |
+| HU-001 | Como equipo de desarrollo, quiero organizar la estructura base del repositorio y definir ramas develop, qa y main para controlar cambios y despliegues. | Alta | HU-001 | Terminado | ambos repos + `adr/ADR-004` |
+| HU-002 | Como equipo técnico, quiero identificar y documentar los dominios funcionales del modelo existente para comprender el alcance y las dependencias del sistema. | Alta | Ninguna | Terminado | `docs/analisis_dominios.md` |
 | HU-003 | Como equipo técnico, quiero contenerizar PostgreSQL para levantar la base en entorno local de forma reproducible. | Alta | HU-002 | Terminado | `PruebaTecnica-DB/docker/` |
 | HU-004 | Como equipo técnico, quiero contenerizar Liquibase e integrarlo al proyecto para versionar el DDL de manera controlada. | Alta | HU-002, HU-003 | Terminado | `PruebaTecnica-DB/liquibase/` |
-| HU-005 | Como equipo técnico, quiero separar el DDL en changelogs organizados por dominio funcional para facilitar mantenimiento y auditoría de cambios. | Alta | HU-001, HU-004 | Terminado | `01_tables/`, `06_indexes/`, `liquibase/changelogs/` |
-| HU-006 | Como responsable de seguridad, quiero diseñar e implementar roles y permisos diferenciados para fortalecer seguridad y trazabilidad operativa. | Alta | HU-001 | En validación | ADR-002 + `09_inserts/01_security_seed.sql` |
-| HU-007 | Como equipo de QA, quiero construir un plan de datos de prueba con orden de carga y validaciones para reproducir escenarios funcionales. | Alta | HU-005 | En validación | `docs/plan_datos_prueba.md` + `09_inserts/` |
+| HU-005 | Como equipo técnico, quiero separar el DDL en changelogs organizados por dominio funcional para facilitar mantenimiento y auditoría de cambios. | Alta | HU-001, HU-004 | Terminado | `01_tables/`, `06_indexes/`, `liquibase/changelogs/`, `11_rollbacks/` |
+| HU-006 | Como responsable de seguridad, quiero diseñar e implementar roles y permisos diferenciados para fortalecer seguridad y trazabilidad operativa. | Alta | HU-001 | Terminado | ADR-002 + `09_inserts/01_security_seed.sql` |
+| HU-007 | Como equipo de QA, quiero construir un plan de datos de prueba con orden de carga y validaciones para reproducir escenarios funcionales. | Alta | HU-005 | Terminado | `docs/plan_datos_prueba.md` + `09_inserts/` |
 | HU-008 | Como equipo técnico, quiero documentar decisiones arquitectónicas y seguimiento para mantener trazabilidad del proceso. | Alta | Transversal | Terminado | carpeta `adr/` + `docs/seguimientos.md` |
 
 ## 3. Criterios de aceptación resumidos
